@@ -78,7 +78,7 @@ const ALLOWED_IPS = [
   //"18.215.189.150",
   "152.58.116.42",// delhi ip
   "45.126.163.10",// xingobets
-  "77.216.134.10" // vegasbook
+  "77.216.134.102" // vegasbook
 
   
 ];
