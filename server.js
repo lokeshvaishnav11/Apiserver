@@ -75,7 +75,7 @@ const ALLOWED_IPS = [
   "91.108.107.22", // dhamka365 done 7 days  29 nov 2026
   "45.11.57.42", // from girl bhopal
   // "2.25.64.176",
-  //"18.215.189.150",
+  "18.215.189.150", // sub domain date 1 dec 2026
   "152.58.116.42",// delhi ip
   "45.126.163.10",// xingobets
   "77.216.134.102" // vegasbook
