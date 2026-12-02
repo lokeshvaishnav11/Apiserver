@@ -72,7 +72,7 @@ const ALLOWED_IPS = [
 //  "161.97.179.118",
   "127.0.0.1",
   "::1",
-  "91.108.107.22", // dhamka365 done 7 days  29 nov 2026
+  "193.203.184.87", // dhamka365 done 7 days  29 nov 2026
   "45.11.57.42", // from girl bhopal
   // "2.25.64.176",
   "18.215.189.150", // sub domain date 1 dec 2026
