@@ -113,7 +113,7 @@ function ipWhitelist(req, res, next) {
 }
 
 // Protect all sportapi and casinoapi endpoints
-app.use(['/sportapi', '/casinoapi'], ipWhitelist);
+// app.use(['/sportapi', '/casinoapi'], ipWhitelist);
 
 
 // =====================================
