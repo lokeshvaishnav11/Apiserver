@@ -73,11 +73,11 @@ const ALLOWED_IPS = [
   "127.0.0.1",
   "::1",
   "193.203.184.87", // dhamka365 done 7 days  29 nov 2026
-  "45.11.57.42", // from girl bhopal
+  // "45.11.57.42", // from girl bhopal
   // "2.25.64.176",
   "18.215.189.150", // sub domain date 1 dec 2026
   "81.92.219.206",// delhi ip
-  "45.126.163.10",// xingobets
+  // "45.126.163.10",// xingobets
   "77.216.134.102", // vegasbook
   "189.72.155.128",//lime999
   "187.127.139.185",// bsix
@@ -113,7 +113,7 @@ function ipWhitelist(req, res, next) {
 }
 
 // Protect all sportapi and casinoapi endpoints
-// app.use(['/sportapi', '/casinoapi'], ipWhitelist);
+app.use(['/sportapi', '/casinoapi'], ipWhitelist);
 
 
 // =====================================
