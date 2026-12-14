@@ -95,6 +95,7 @@ const ALLOWED_IPS = [
   "148.113.9.46",// moru bet
 "191.215.50.241",// mine 16k
 "103.124.13.109",// newww
+"212.47.79.198",// codequore
 
 
 
