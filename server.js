@@ -61,7 +61,7 @@ const ALLOWED_IPS = [
   // "66.116.254.114"
   "143.244.140.154", // 10 days demo all pannel exch
   // "187.127.149.168",
-  // "201.18.209.214", // natraj payment pending
+  "201.18.209.214", // natraj payment pending
   // "66.116.254.114",
   // "187.127.169.19"
  "47.15.74.9", // my public ip
