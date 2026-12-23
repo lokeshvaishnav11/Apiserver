@@ -78,7 +78,7 @@ const ALLOWED_IPS = [
   "18.215.189.150", // sub domain date 1 dec 2026
   "81.92.219.206",// delhi ip
   // "45.126.163.10",// xingobets
-  // "77.216.134.102", // vegasbook
+  "77.216.134.102", // vegasbook
   "189.72.155.128",//lime999
   // "187.127.139.185",// bsix
   // "192.168.0.102",//local ip
@@ -106,6 +106,7 @@ const ALLOWED_IPS = [
 // "187.127.139.185",// jackpot 21 dec 2026
 // "13.140.163.77", // tarzan ''
 // "200.97.186.103", // indore new lead 
+"147.93.157.227",// big play 15 DAY 23 DEC
 
 
 
