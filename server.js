@@ -61,7 +61,7 @@ const ALLOWED_IPS = [
   // "66.116.254.114"
   "143.244.140.154", // 10 days demo all pannel exch
   // "187.127.149.168",
-  "201.18.209.214", // natraj payment pending
+  // "201.18.209.214", // natraj payment pending
   // "66.116.254.114",
   // "187.127.169.19"
  "47.15.74.9", // my public ip
@@ -75,7 +75,7 @@ const ALLOWED_IPS = [
   "200.97.184.226", // dhamka365 done 7 days  29 nov 2026
   // "45.11.57.42", // from girl bhopal
   // "2.25.64.176",
-  "18.215.189.150", // sub domain date 1 dec 2026
+  // "18.215.189.150", // sub domain date 1 dec 2026
   "81.92.219.206",// delhi ip
   // "45.126.163.10",// xingobets
   "77.216.134.102", // vegasbook
