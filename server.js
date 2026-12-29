@@ -104,7 +104,7 @@ const ALLOWED_IPS = [
 
 
 "3.232.170.184", // skymiri
-// "200.97.186.103",
+"200.97.186.103", // done farzod bhopal 
 // "187.127.139.185",// jackpot 21 dec 2026
 // "13.140.163.77", // tarzan ''
 // "200.97.186.103", // indore new lead 
@@ -114,7 +114,8 @@ const ALLOWED_IPS = [
  "155.121.226.4",
 "155.121.226.5", //betrao365
 "212.47.79.198", // codeqoure
-"13.140.163.77", //tarzan
+"13.140.163.77", //tarzan only sport
+"13.200.124.154",// demo 2 days 29 dec 2026 dwk
 
 
 
