@@ -117,7 +117,7 @@ const ALLOWED_IPS = [
 "212.47.79.198", // codeqoure
 "13.140.163.77", //tarzan only sport
 // "13.200.124.154",// demo 2 days 29 dec 2026 dwk
-"189.72.155.128",//lime999
+"88.222.245.6",//lime999
 
 
 
