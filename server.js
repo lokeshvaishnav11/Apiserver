@@ -969,7 +969,7 @@ app.get("/sportapi/privateData", async (req, res) => {
 
 
 const SPORTS_RESULT_URL =
-  "https://diamond-result-v2.avrkhub.in/get_result";
+  "https://diamond-result.daimond-api.site/get_result";
 
 app.get("/sportapi/sportsResult", async (req, res) => {
   try {
